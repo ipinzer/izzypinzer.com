@@ -185,7 +185,6 @@ how the website works and looks.
 ipinzer.github.io/
   .vscode/            # shared VS Code tasks and Run configurations
   public/             # files served without processing, including PDFs
-  scripts/            # maintenance and deployment helper scripts
 src/
   assets/             # source photos that Astro optimizes during builds
     projects/<slug>/  # one photo gallery folder per project
@@ -227,7 +226,6 @@ page.
 | Change the shared page shell or metadata | `src/layouts` | [`src/layouts/README.md`](src/layouts/README.md) |
 | Change shared image-loading behavior | `src/lib` | [`src/lib/README.md`](src/lib/README.md) |
 | Change colors, fonts, spacing, or general appearance | `src/styles` | [`src/styles/README.md`](src/styles/README.md) |
-| Use or maintain deployment helpers | `scripts` | [`scripts/README.md`](scripts/README.md) |
 
 Do not edit `node_modules`, `.astro`, or `dist`. They are generated folders:
 `node_modules` contains installed packages, `.astro` contains temporary Astro
