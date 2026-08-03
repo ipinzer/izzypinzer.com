@@ -8,7 +8,3 @@ meta:
   Role: "Interior Designer"
   Responsibilities: "Assisted in finish specifications;  Floor plans, elevations, reflected ceiling plans, and details; Renderings in Enscape."
 ---
-
-Write the project description here.
-
-**Concept:** Write the concept here.

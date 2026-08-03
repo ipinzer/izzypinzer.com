@@ -522,6 +522,242 @@
     "alt": "Custom Luminaire - Djembe-1.png"
    }
   ],
+   "hamilton-renovation":  [
+   {
+    "file": "Hamilton_View_1.png",
+    "alt": "Hamilton_View_1.png"
+   },
+   {
+    "file": "Hamilton_View_2.png",
+    "alt": "Hamilton_View_2.png"
+   },
+   {
+    "file": "Hamilton_Presentation_1.png",
+    "alt": "Hamilton_Presentation_1.png"
+   },
+   {
+    "file": "Hamilton_Presentation_2.png",
+    "alt": "Hamilton_Presentation_2.png"
+   },
+   {
+      "file": "Hamilton_Presentation_3.png",
+      "alt": "Hamilton_Presentation_3.png"
+   },
+   {
+      "file": "Hamilton_Presentation_4.png",
+      "alt": "Hamilton_Presentation_4.png"
+   },
+   {
+      "file": "Hamilton_Presentation_5.png",
+      "alt": "Hamilton_Presentation_5.png"
+   },
+   {
+      "file": "Hamilton_Drawings_1.png",
+      "alt": "Hamilton_Drawings_1.png"
+   },
+   {
+      "file": "Hamilton_Drawings_2.png",
+      "alt": "Hamilton_Drawings_2.png"
+   },
+   {
+      "file": "Hamilton_Drawings_3.png",
+      "alt": "Hamilton_Drawings_3.png"
+   },
+   {
+      "file": "Hamilton_Drawings_4.png",
+      "alt": "Hamilton_Drawings_4.png"
+   },
+   {
+      "file": "Hamilton_Drawings_5.png",
+      "alt": "Hamilton_Drawings_5.png"
+   },
+   {
+      "file": "Hamilton_Drawings_6.png",
+      "alt": "Hamilton_Drawings_6.png"
+   },
+   {
+      "file": "Hamilton_Drawings_7.png",
+      "alt": "Hamilton_Drawings_7.png"
+   },
+   {
+      "file": "Hamilton_Drawings_8.png",
+      "alt": "Hamilton_Drawings_8.png"
+   },
+   {
+      "file": "Hamilton_Drawings_9.png",
+      "alt": "Hamilton_Drawings_9.png"
+   },
+   {
+      "file": "Hamilton_Drawings_10.png",
+      "alt": "Hamilton_Drawings_10.png"
+   },
+   {
+      "file": "Hamilton_Drawings_11.png",
+      "alt": "Hamilton_Drawings_11.png"
+   },
+   {
+      "file": "Hamilton_Drawings_12.png",
+      "alt": "Hamilton_Drawings_12.png"
+   }
+  ],
+     "higher-education-library-relocation":  [
+   {
+    "file": "Library_View_1.jpg",
+    "alt": "Library_View_1.jpg"
+   },
+   {
+    "file": "Library_View_2.jpg",
+    "alt": "Library_View_2.jpg"
+   },
+   {
+    "file": "Library_View_3.jpg",
+    "alt": "Library_View_3.jpg"
+   },
+   {
+    "file": "Library_View_4.jpg",
+    "alt": "Library_View_4.jpg"
+   },
+   {
+    "file": "Library_View_5.jpg",
+    "alt": "Library_View_5.jpg"
+   },
+   {
+      "file": "Library_Drawings_1.png",
+      "alt": "Library_Drawings_1.png"
+   },
+   {
+      "file": "Library_Drawings_2.png",
+      "alt": "Library_Drawings_2.png"
+   },
+   {
+      "file": "Library_Drawings_3.png",
+      "alt": "Library_Drawings_3.png"
+   }
+  ],
+     "somerville-bakerly-relocation":  [
+   {
+    "file": "Somerville_View_1.png",
+    "alt": "Somerville_View_1.png"
+   },
+   {
+    "file": "Somerville_View_2.png",
+    "alt": "Somerville_View_2.png"
+   },
+   {
+    "file": "Somerville_Plan_1.png",
+    "alt": "Somerville_Plan_1.png"
+   },
+   {
+    "file": "Somerville_Plan_2.png",
+    "alt": "Somerville_Plan_2.png"
+   },
+   {
+      "file": "Somerville_Plan_3.png",
+      "alt": "Somerville_Plan_3.png"
+   },
+   {
+      "file": "Somerville_Plan_4.png",
+      "alt": "Somerville_Plan_4.png"
+   },
+   {
+      "file": "Somerville_Details_1.png",
+      "alt": "Somerville_Details_1.png"
+   },
+   {
+      "file": "Somerville_Details_2.png",
+      "alt": "Somerville_Details_2.png"
+   }
+  ],
+    "newton-new-construction":  [
+   {
+    "file": "Newton_View_1.png",
+    "alt": "Newton_View_1.png"
+   },
+   {
+    "file": "Newton_View_2.png",
+    "alt": "Newton_View_2.png"
+   },
+   {
+    "file": "Newton_View_3.png",
+    "alt": "Newton_View_3.png"
+   },
+   {
+    "file": "Newton_View_4.png",
+    "alt": "Newton_View_4.png"
+   },
+   {
+      "file": "Newton_View_5.png",
+      "alt": "Newton_View_5.png"
+   },
+   {
+      "file": "Newton_View_6.png",
+      "alt": "Newton_View_6.png"
+   },
+   {
+      "file": "Newton_View_7.png",
+      "alt": "Newton_View_7.png"
+   },
+   {
+      "file": "Newton_View_8.png",
+      "alt": "Newton_View_8.png"
+   },
+     {
+      "file": "Newton_View_9.png",
+      "alt": "Newton_View_9.png"
+   },
+     {
+      "file": "Newton_View_10.png",
+      "alt": "Newton_View_10.png"
+   },
+   {
+      "file": "Newton_Drawings_1.png",
+      "alt": "Newton_Drawings_1.png"
+   },
+   {
+      "file": "Newton_Drawings_2.png",
+      "alt": "Newton_Drawings_2.png"
+   },
+   {
+      "file": "Newton_Drawings_3.png",
+      "alt": "Newton_Drawings_3.png"
+   },
+   {
+      "file": "Newton_Drawings_4.png",
+      "alt": "Newton_Drawings_4.png"
+   },
+   {
+      "file": "Newton_Drawings_5.png",
+      "alt": "Newton_Drawings_5.png"
+   },
+   {
+      "file": "Newton_Drawings_6.png",
+      "alt": "Newton_Drawings_6.png"
+   },
+   {
+      "file": "Newton_Drawings_7.png",
+      "alt": "Newton_Drawings_7.png"
+   },
+   {
+      "file": "Newton_Drawings_8.png",
+      "alt": "Newton_Drawings_8.png"
+   },
+   {
+      "file": "Newton_Drawings_9.png",
+      "alt": "Newton_Drawings_9.png"
+   },
+   {
+      "file": "Newton_Drawings_10.png",
+      "alt": "Newton_Drawings_10.png"
+   },
+   {
+      "file": "Newton_Drawings_11.png",
+      "alt": "Newton_Drawings_11.png"
+   },
+   {
+      "file": "Newton_Drawings_12.png",
+      "alt": "Newton_Drawings_12.png"
+   }
+  ],
     "internship-work": [
      {
         "file": "LawrenceAcademicRenovation1.png",

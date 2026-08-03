@@ -8,7 +8,3 @@ meta:
   Role: "Interior Designer"
   Responsibilities: "Assisted in finish, fixture, and lighting specifications; Detailed drawings; Renderings; Finish and lighting fixture schedules."
 ---
-
-Write the project description here.
-
-**Concept:** Write the concept here.
