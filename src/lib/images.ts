@@ -33,19 +33,35 @@ function cleanAlt(alt: string, fallback: string): string {
 
 /** Ordered gallery images for a project slug. */
 export function projectImages(slug: string): Img[] {
+  const manifestEntries = (projectManifest[slug] ?? []).map((entry) => entry.file);
+
   const entries = Object.entries(projectFiles)
     .filter(([path]) => path.includes(`/projects/${slug}/`))
-    .sort(([a], [b]) => a.localeCompare(b));
+    .map(([path, mod]) => {
+      const file = path.split("/").pop()!;
+      return { path, mod, file };
+    });
+
+  const order = new Map(
+    manifestEntries.map((file, index) => [file, index]),
+  );
+
+  entries.sort((a, b) => {
+    const aIndex = order.get(a.file) ?? Number.MAX_SAFE_INTEGER;
+    const bIndex = order.get(b.file) ?? Number.MAX_SAFE_INTEGER;
+
+    if (aIndex !== bIndex) return aIndex - bIndex;
+    return a.file.localeCompare(b.file);
+  });
+
   const altFor = (file: string) =>
     projectManifest[slug]?.find((m) => m.file === file)?.alt ?? "";
-  return entries.map(([path, mod]) => {
-    const file = path.split("/").pop()!;
-    return {
-      src: mod.default,
-      file,
-      alt: cleanAlt(altFor(file), "Interior render"),
-    };
-  });
+
+  return entries.map(({ mod, file }) => ({
+    src: mod.default,
+    file,
+    alt: cleanAlt(altFor(file), "Interior render"),
+  }));
 }
 
 export function projectCover(slug: string, preferredFile?: string): Img | undefined {
